@@ -1,0 +1,19 @@
+# Core — always required
+numpy>=1.24.0
+
+# PyTorch models (.pt, .pth, .pkl)
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+
+# SafeTensors models (.safetensors)
+# pip install safetensors
+safetensors>=0.4.0
+
+# ONNX models (.onnx)
+# pip install onnx onnxruntime
+onnx>=1.14.0
+onnxruntime>=1.16.0
+
+# TensorFlow / Keras models (.h5, SavedModel)
+# pip install tensorflow
+tensorflow>=2.13.0
