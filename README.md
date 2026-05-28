@@ -34,7 +34,7 @@ verify   → Checks a model against that fingerprint before loading
 ### Quick Start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Model-Integrity-Verifier
+git clone https://github.com/Freedomwithin/AI-Model-Integrity-Verifier
 cd AI-Model-Integrity-Verifier
 pip install numpy torch  # or onnx, tensorflow — only install what you need
 
@@ -166,7 +166,7 @@ If you need the full stack — Tier 1 TEE attestation, Tier 2 HMAC verification,
 
 No ZK required for the Lite tier. Just a straight answer: *can your deployment detect weight tampering?*
 
-→ **Contact: Sovereign Intelligence Core** (link to your site/email)
+→ **[Book a 30-minute inquiry call](https://calendly.com/jonathon-koerner/ai-model-integrity-verifier-inquiry)** — or visit [trustchainsovereign.com](https://www.trustchainsovereign.com)
 
 ---
 
@@ -176,4 +176,4 @@ MIT — use it, modify it, ship it. If you build something with it, a star is ap
 
 ---
 
-*Built by [Sovereign Intelligence Core](https://your-site.com) — we find the blind spots.*
+*Built by [Sovereign Intelligence Core](https://www.trustchainsovereign.com) — we find the blind spots.*
